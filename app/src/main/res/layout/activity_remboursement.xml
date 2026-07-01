@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btnAddRemboursement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ajouter remboursement"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerRemboursements"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>

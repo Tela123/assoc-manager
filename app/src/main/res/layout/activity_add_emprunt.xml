@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etMemberId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID membre"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etMontant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Montant"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etInteret"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Taux intérêt (%)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etDateEmprunt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date emprunt" />
+
+        <EditText
+            android:id="@+id/etDateEcheance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date échéance" />
+
+        <Button
+            android:id="@+id/btnSaveEmprunt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Enregistrer" />
+
+    </LinearLayout>
+
+</ScrollView>

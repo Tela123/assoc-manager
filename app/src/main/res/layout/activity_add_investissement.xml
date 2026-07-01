@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/etProjet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Projet"/>
+
+        <EditText
+            android:id="@+id/etMontant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Montant"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/etRendement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Rendement (%)"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date"/>
+
+        <Button
+            android:id="@+id/btnSaveInvestissement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Enregistrer"/>
+
+    </LinearLayout>
+
+</ScrollView>
